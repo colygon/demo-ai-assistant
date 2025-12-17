@@ -10,4 +10,6 @@ dependencies = [
     "snowflake-ml-python==1.9",
     "snowflake-snowpark-python>=1.37.0",
     "streamlit>=1.49.0",
+    "crewai>=0.86.0",
+    "langchain-openai>=0.3.0",
 ]
